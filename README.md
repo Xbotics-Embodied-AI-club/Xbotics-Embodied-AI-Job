@@ -116,6 +116,15 @@ Xbotics具身智能社区内推清单
 
 ## 2. Rolling Recruitment | 滚动招聘 
 
+**[2026.12.1]**
+[大湾区大学智能机器人研究中心 - 工程师 - 社招](https://mp.weixin.qq.com/s/6vUe89ybKqN1BvlMtpg1yg)
+
+**[2026.12.1]**
+[上海清智涌现智能科技有限公司 - 售前岗、机器人集成架构师、机器人集成/控制工程师、AI技术项目经理 - 社招](https://mp.weixin.qq.com/s/J9bG7E6hMQq1jjZpUtqUig)
+
+**[2026.12.1]**
+[玉溪家园人力资源服务有限公司 - 具身智能数据采集员 - 社招](https://mp.weixin.qq.com/s/zbv5sMk1S94vrPkfH-nqyg)
+
 **[2026.11.30]**
 [风峦数字科技 - 机器人项目主美/机器人软硬件产品经理/Agent 开发工程师/嵌入式软件工程师/UX 设计师（教育产品） - 社招](https://mp.weixin.qq.com/s/lBZMDyf6YqC3oOMSq7Sk1A)
 
