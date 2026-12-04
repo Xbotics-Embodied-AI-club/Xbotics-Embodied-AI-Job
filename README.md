@@ -114,7 +114,28 @@ Xbotics具身智能社区内推清单
 
 </details>
 
-## 2. Rolling Recruitment | 滚动招聘 
+## 2. Rolling Recruitment | 滚动招聘
+
+**[2026.12.4]**
+[上海人工智能实验室-数字世界构建与机器人自主操作研究 - 实习生](https://www.xiaohongshu.com/discovery/item/6b10467b000000001f0388c9?source=webshare&xhsshare=pc_web&xsec_token=ABBc4oRGZnBZqEwvoweWYTdhFg4fGJMzryUsHHjB2uksg=&xsec_source=pc_share)
+
+**[2026.12.3]**
+[松延动力 - 运控算法实习生（偏机器人测试) - 实习]( https://www.xiaohongshu.com/discovery/item/6b11858f000000001b02a615?source=webshare&xhsshare=pc_web&xsec_token=ABUDHjDLAuV6HPslidT5pk8Gl82KNW_s9yCvGEg0hJb1I=&xsec_source=pc_share)
+
+**[2026.12.3]**
+[松延动力 - 具身智能研究员 - 社招]( https://www.xiaohongshu.com/discovery/item/6b119218000000000c00c836?source=webshare&xhsshare=pc_web&xsec_token=ABUDHjDLAuV6HPslidT5pk8PWWKAU33E_VENnw3YyTn7A=&xsec_source=pc_share)
+
+**[2026.12.3]**
+[阶跃星辰（StepFun）基模团队 - Physical AI 领域专家，包含工程（机械、电气、CAD/CAE、3D）与具身机器人方向 - 社招](https://www.xiaohongshu.com/discovery/item/6b0e794e000000002c037088?source=webshare&xhsshare=pc_web&xsec_token=ABTzsSTWSnO5Fa39kbvL8i0HqhRNapTAk0SjRq--4j4zs=&xsec_source=pc_share)
+
+**[2026.12.2]**
+[深圳理工大学 - 具身智能+人工智能 - 特聘副教授/研究助理教授/博士后](https://www.xiaohongshu.com/discovery/item/6b0bc878000000002b025aa2?source=webshare&xhsshare=pc_web&xsec_token=AB4kt0LLDq4EZIT_wRltCGAPZvhhO4vfEducQJKeZMKqk=&xsec_source=pc_share)
+
+**[2026.12.1]**
+[Ropedia - Robotic Agent 算法实习生/Real-to-Sim 算法实习生/Robotics Post-training（RL）算法实习生]( https://www.xiaohongshu.com/discovery/item/6b0956240000000019038f21?source=webshare&xhsshare=pc_web&xsec_token=ABXFOTJTMAMotsJvR_yHkfCpX1rnlRHgpDPNIDUtZ14mQ=&xsec_source=pc_share)
+
+**[2026.12.1]**
+[NVIDIA上海 - 机器人操作 - 社招](https://www.xiaohongshu.com/discovery/item/6b094eb8000000002b03b061?source=webshare&xhsshare=pc_web&xsec_token=ABXFOTJTMAMotsJvR_yHkfCrrOcujNqpCNbbTLiH5zLQU=&xsec_source=pc_share)
 
 **[2026.12.1]**
 [大湾区大学智能机器人研究中心 - 工程师 - 社招](https://mp.weixin.qq.com/s/6vUe89ybKqN1BvlMtpg1yg)
