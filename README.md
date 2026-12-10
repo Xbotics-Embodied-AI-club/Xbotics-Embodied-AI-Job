@@ -116,6 +116,19 @@ Xbotics具身智能社区内推清单
 
 ## 2. Rolling Recruitment | 滚动招聘
 
+**[2026.12.9]**
+[中兴通讯 - 机器人算法实习生运动控制与仿真方向/机器人本体系统实习生
+机电方向 - 实习](https://www.xiaohongshu.com/discovery/item/6b1966db0000000028012f07?source=webshare&xhsshare=pc_web&xsec_token=ABIANNVTKBj0zIE5dnHkO1sSOPUHLFzPo2hq7aaIinvwA=&xsec_source=pc_share)
+
+**[2026.12.9]**
+[深圳理工大学生物医学工程学院 - 医学人工智能和机器人方向 - 博士后](https://www.xiaohongshu.com/discovery/item/6b193b7a000000000901e02b?source=webshare&xhsshare=pc_web&xsec_token=ABIANNVTKBj0zIE5dnHkO1sR00PL_8_1_qOYfII3lD3TQ=&xsec_source=pc_share)
+
+**[2026.12.8]**
+[中山大学跨域具身智能实验室 - 具身智能工程师 - 社招](https://www.xiaohongshu.com/discovery/item/6afc6c40000000001b01d66e?source=webshare&xhsshare=pc_web&xsec_token=ABPW2tVvrO0UmcdQctGc9vBdzAS1yrKIHJdCgH-fTcRLM=&xsec_source=pc_share)
+
+**[2026.12.8]**
+[ScanArk - 具身仿真-部署业务负责人/多模态3D算法工程师等 - 全职]( https://www.xiaohongshu.com/discovery/item/6b13e6ee000000000c00d105?source=webshare&xhsshare=pc_web&xsec_token=AB-ug4hUV7nsClDhfEI0piYjY8N8be2_qRTd6MDLuBS38=&xsec_source=pc_share)
+
 **[2026.12.4]**
 [上海人工智能实验室-数字世界构建与机器人自主操作研究 - 实习生](https://www.xiaohongshu.com/discovery/item/6b10467b000000001f0388c9?source=webshare&xhsshare=pc_web&xsec_token=ABBc4oRGZnBZqEwvoweWYTdhFg4fGJMzryUsHHjB2uksg=&xsec_source=pc_share)
 
