@@ -116,6 +116,15 @@ Xbotics具身智能社区内推清单
 
 ## 2. Rolling Recruitment | 滚动招聘
 
+**[2026.12.10]**
+[中国人民大学雄安未来智造产业研究院 - 具身智能、无人系统、机器人与机器学习、智能硬件等专业教师 - 社招](https://mp.weixin.qq.com/s/6JrTz38FHoFPbbhKJ5WQRA)
+
+**[2026.12.10]**
+[天津融霖科技有限公司 - 具身标注质检/采集人员（实习生）/采集项目专员 - 实习/全职](https://mp.weixin.qq.com/s/atEL9zsq-RthiRao00dzpA)
+
+**[2026.12.10]**
+[上海交大工研院 AI Wave-Maker - 机器人学习工程师/多模态算法工程师/具身智能算法工程师/机器人运动控制算法工程师等 - 校招/实习/全职](https://mp.weixin.qq.com/s/tqfaz55eauhy_GidojBjvA)
+
 **[2026.12.9]**
 [中兴通讯 - 机器人算法实习生运动控制与仿真方向/机器人本体系统实习生
 机电方向 - 实习](https://www.xiaohongshu.com/discovery/item/6b1966db0000000028012f07?source=webshare&xhsshare=pc_web&xsec_token=ABIANNVTKBj0zIE5dnHkO1sSOPUHLFzPo2hq7aaIinvwA=&xsec_source=pc_share)
