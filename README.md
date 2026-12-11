@@ -116,6 +116,9 @@ Xbotics具身智能社区内推清单
 
 ## 2. Rolling Recruitment | 滚动招聘
 
+**[2026.12.11]**
+[源策未来 - 运控算法(人形经验)/Slam算法(激光&vslam)为主)/测试专家(算法&软件 - 社招](https://www.xiaohongshu.com/discovery/item/6b1b7a3f000000000c00d76c?source=webshare&xhsshare=pc_web&xsec_token=ABX7sEJH0xKqJABfTFHxBeaDSIMQArbPECUUUVQOF_xAU=&xsec_source=pc_share)
+
 **[2026.12.10]**
 [中国人民大学雄安未来智造产业研究院 - 具身智能、无人系统、机器人与机器学习、智能硬件等专业教师 - 社招](https://mp.weixin.qq.com/s/6JrTz38FHoFPbbhKJ5WQRA)
 
