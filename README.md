@@ -117,7 +117,13 @@ Xbotics具身智能社区内推清单
 ## 2. Rolling Recruitment | 滚动招聘
 
 **[2026.12.12]**
+[华东师范大学认知智能与具身交互实验室 - 人工智能与认知科学交叉研究/具身交互与智能系统研发 - 博士后、科研助理](https://mp.weixin.qq.com/s/g5G967Z3Ke_zkHO9xA-pYQ)
+
+**[2026.12.12]**
 [太原理工大学占小红教授团队 - 事业编制教学科研岗:机器人与智能系统/控制科学与工程等方向 - 博士/科研人员](https://mp.weixin.qq.com/s/HLYK1fDrwjbi3hCYNFsByA)
+
+**[2026.12.12]**
+[如身机器人 - 具身智能工程师/运动控制算法工程师/机器人软件工程师/具身数据采集开发工程师等 - 27届校招](https://mp.weixin.qq.com/s/99AP46yX0tb-d5KGT5XfQw)
 
 **[2026.12.11]**
 [源策未来 - 运控算法(人形经验)/Slam算法(激光&vslam)为主)/测试专家(算法&软件) - 社招](https://www.xiaohongshu.com/discovery/item/6b1b7a3f000000000c00d76c?source=webshare&xhsshare=pc_web&xsec_token=ABX7sEJH0xKqJABfTFHxBeaDSIMQArbPECUUUVQOF_xAU=&xsec_source=pc_share)
