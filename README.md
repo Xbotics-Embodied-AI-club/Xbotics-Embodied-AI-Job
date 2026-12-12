@@ -26,6 +26,9 @@ Xbotics具身智能社区内推清单
 [Awesome-Robot-Learning](https://github.com/RayYoh/Awesome-Robot-Learning)
  — 机器人学习（主要为操作 / Manipulation）资源合集。 
 
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
+ — 按主题整理机器人硬件、模型、仿真、数据集与评测基准。
+
 [Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics)
  — 大语言/多模态模型在机器人／RL中的论文、代码及相关网站。 
 
