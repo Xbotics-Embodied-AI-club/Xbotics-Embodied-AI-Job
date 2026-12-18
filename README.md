@@ -117,7 +117,13 @@ Xbotics具身智能社区内推清单
 ## 2. Rolling Recruitment | 滚动招聘
 
 **[2026.12.18]**
+[炎曦动力 - 芯片架构与设计/芯片验证/硬件研发/嵌入式软件/编译器与工具链/具身智能/研发质量方向 - 全职/实习](https://www.xiaohongshu.com/discovery/item/6b23ce85000000000b03a2b9?source=webshare&xhsshare=pc_web&xsec_token=ABMlYFQypQJ_xVaj52jj1RLXsFqBFoxpeObtyPxN-hg4Q=&xsec_source=pc_share)
+
+**[2026.12.18]**
 [太原理工大学占小红教授团队 - 控制科学与工程/计算机科学与技术/机器人与智能系统方向 - 教学科研/博士](./2025/太原理工大学占小红教授团队)
+
+**[2026.12.17]**
+[戴盟机器人 - 高级PCB工程师/资深机械结构工程师 - 社招](https://www.xiaohongshu.com/discovery/item/6b239c3b000000000401908f?source=webshare&xhsshare=pc_web&xsec_token=ABMlYFQypQJ_xVaj52jj1RLYakwzTcN3P6kxcvkQvxFEc=&xsec_source=pc_share)
 
 **[2026.12.16]**
 [中豫具身智能实验室 - 机器人/具身智能相关方向 - 研究员/博士](https://mp.weixin.qq.com/s/UxB50gqw7mevQj8MY-SMXA)
@@ -125,11 +131,20 @@ Xbotics具身智能社区内推清单
 **[2026.12.16]**
 [昆明智能机器人 - 具身智能机器人应用技术员30人 - 实习](https://mp.weixin.qq.com/s/VDkTaDzirQiiqljc93QrHw)
 
+**[2026.12.15]**
+[西湖大学金耀初院士组 - 具身智能方向 - 科研助理]( https://www.xiaohongshu.com/discovery/item/6b2114de0000000013006561?source=webshare&xhsshare=pc_web&xsec_token=ABGGmmouVnZwJslPs0AN_RT9SMp2IyZiZagm8DV1MMvic=&xsec_source=pc_share)
+
+**[2026.12.15]**
+[深圳理工大学 - 具身智能/人工智能方向 - 特聘副教授，博士后]( https://www.xiaohongshu.com/discovery/item/6b0bc878000000002b025aa2?source=webshare&xhsshare=pc_web&xsec_token=AB4kt0LLDq4EZIT_wRltCGAITQuUjf-jnBmzngxmZeXvg=&xsec_source=pc_share)
+
 **[2026.12.14]**
 [高德具身业务部 - 具身智能机械工程师/具身智能数据闭环平台研发工程师/具身智能数据闭环算法数据工程师/具身智能数据闭环仿真引擎研发工程师等 - 全职/社招](https://mp.weixin.qq.com/s/wKk4YOSTHbAdRus6vcWGgw)
 
 **[2026.12.14]**
 [南京工业大学计算机与信息工程学院（人工智能学院） - 具身智能与智能机器人/人形机器人与仿生机器人/机器人感知、认知与决策/机器人运动规划与控制等 - 博士/高层次人才](https://mp.weixin.qq.com/s/26Fo-mMw8bdksrHk3LAwyw)
+
+**[2026.12.14]**
+[OriginFlow - 具身智能算法、硬件、软件及品牌传播等方向 - 社招]( https://www.xiaohongshu.com/discovery/item/6b1c33100000000026011241?source=webshare&xhsshare=pc_web&xsec_token=ABYJxjwz-_X2nVHpmhqMw8DZ3iGdPAwZQewLBxsXJiVp8=&xsec_source=pc_share)
 
 **[2026.12.12]**
 [华东师范大学认知智能与具身交互实验室 - 人工智能与认知科学交叉研究/具身交互与智能系统研发 - 博士后、科研助理](https://mp.weixin.qq.com/s/g5G967Z3Ke_zkHO9xA-pYQ)
