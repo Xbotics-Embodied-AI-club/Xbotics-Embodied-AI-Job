@@ -116,6 +116,12 @@ Xbotics具身智能社区内推清单
 
 ## 2. Rolling Recruitment | 滚动招聘
 
+**[2026.12.20]**
+[光明实验室 - 具身智能方向 - 博士后](https://mp.weixin.qq.com/s/qmh_se8Tg1yH5p_pUxyTDA)
+
+**[2026.12.19]**
+[国家具身智能应用中试基地 - 具身智能方向 - 博士后](https://mp.weixin.qq.com/s/1pri1EyeLjMtcC1oz6zflA)
+
 **[2026.12.18]**
 [炎曦动力 - 芯片架构与设计/芯片验证/硬件研发/嵌入式软件/编译器与工具链/具身智能/研发质量方向 - 全职/实习](https://www.xiaohongshu.com/discovery/item/6b23ce85000000000b03a2b9?source=webshare&xhsshare=pc_web&xsec_token=ABMlYFQypQJ_xVaj52jj1RLXsFqBFoxpeObtyPxN-hg4Q=&xsec_source=pc_share)
 
