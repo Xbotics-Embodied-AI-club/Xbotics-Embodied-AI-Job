@@ -116,6 +116,39 @@ Xbotics具身智能社区内推清单
 
 ## 2. Rolling Recruitment | 滚动招聘
 
+**[2026.12.25]**
+[南京工业大学 - 具身智能及机器人相关 - 博士/青年学者](https://mp.weixin.qq.com/s/NJbB_gjG2mAFA23awNrZMw)
+
+**[2026.12.25]**
+[全能具身智能科技（苏州）有限公司 - 测试技术员/制程检验员 - 社招](https://mp.weixin.qq.com/s/TOsW2mxK7C54gG_F2x4FtA)
+
+**[2026.12.24]**
+[西湖大学 TGAI 实验室 - 具身智能方向 - 科研助理](https://www.xiaohongshu.com/discovery/item/6b2c962c0000000006027320?source=webshare&xhsshare=pc_web&xsec_token=ABlsaxO0fzlpCItu-j9XRDXizbDlfaJvDUOlUWvXc116M=&xsec_source=pc_share)
+
+**[2026.12.24]**
+[具身机器人学习研究员 - 全职 - Base：上海](https://www.xiaohongshu.com/discovery/item/6b2cfa07000000000402689a?source=webshare&xhsshare=pc_web&xsec_token=ABlsaxO0fzlpCItu-j9XRDXkHNQeM2XJ0VSEXV8NRW50I=&xsec_source=pc_share)
+
+**[2026.12.24]**
+[松延动力 - 高级战略经理（具身方向） - 全职](https://www.xiaohongshu.com/discovery/item/6b2c9b57000000000f02bc64?source=webshare&xhsshare=pc_web&xsec_token=ABlsaxO0fzlpCItu-j9XRDXkrH-MD394LNftquHb4_8HU=&xsec_source=pc_share)
+
+**[2026.12.24]**
+[南京大学智能科学与技术学院邴振山课题组 - 机器人/具身智能方向 - 博士后]( https://www.xiaohongshu.com/discovery/item/6b2b6b730000000029013b65?source=webshare&xhsshare=pc_web&xsec_token=ABFGZzYV9i5vKbTxcwQnsf9ADn19vYvWbIq-1Y-WN8G24=&xsec_source=pc_share)
+
+**[2026.12.24]**
+[上海创智学院具身智能课题组 - 数据采集员 - 社招](https://www.xiaohongshu.com/discovery/item/6b28ab25000000000202d69a?source=webshare&xhsshare=pc_web&xsec_token=ABoE3l0Fbco4iA3iiN4YfPX7AzJ_yVb1spXc6aRDfkHAA=&xsec_source=pc_share)
+
+**[2026.12.23]**
+[上海创智学院科学具身智能实验室 -机器人感知与精细操作/科学具身智能体（Embodied Agent）/多机械臂协作与群体智能 - 实习](https://www.xiaohongshu.com/discovery/item/6b264f510000000013007b9f?source=webshare&xhsshare=pc_web&xsec_token=ABNIzCWTTrf9FLMjP4Xalrn64NwmDnCtHL9D1sp2h5A-c=&xsec_source=pc_share)
+
+**[2026.12.23]**
+[邯郸科创产业园 - 具身智能数据采集员 - 社招](https://mp.weixin.qq.com/s/h8450iSLQJeD8SzTcbJguw)
+
+**[2026.12.22]**
+[合肥第四定律机器人有限公司 - 感知决策算法工程师（视触融合方向）/机器人规控算法工程师/具身智能大模型算法工程师 - 全职](https://mp.weixin.qq.com/s/W2ekry97f_KlI9wEo47paw)
+
+**[2026.12.21]**
+[华东师范大学认知智能与具身交互实验室 - 博士后/科研助理](./2025/华东师范大学认知智能与具身交互实验室)
+
 **[2026.12.20]**
 [光明实验室 - 具身智能方向 - 博士后](https://mp.weixin.qq.com/s/qmh_se8Tg1yH5p_pUxyTDA)
 
